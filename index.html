@@ -259,6 +259,10 @@
     rh: '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/>',
     lupa: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
     caixa: '<rect x="3" y="9" width="18" height="11" rx="2"/><path d="M7 9V4h10v5M3 14h18M8 17h2"/>',
+    relogio: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    lista: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3v2h6V3M9 10h6M9 14h6M9 18h3"/>',
+    estrela: '<path d="m12 3 2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7L12 3Z"/>',
+    contagem: '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 8v8M10.5 8v8M14 8v8M6 15l11-6"/>',
     conferir: '<path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="m9 15 2.2 2.2L15.5 13"/>'
   };
 
@@ -279,10 +283,20 @@
       detalhe: 'Quem folga, quem cobre e os extras chamados em cada dia, com as diárias e o Pix de cada um. Gera a escala da semana pronta para o WhatsApp.'
     },
     {
+      nome: 'Escala das padarias', icone: 'relogio', cor: '#0369a1', url: 'https://escala-padarias.web.app/',
+      resumo: 'Equipe, horas 100% e escala 5x2.',
+      detalhe: 'Para o Centro e o Cassino: lança as horas 100% de segunda a sábado, com o resumo para pagar no sábado, e monta a escala 5x2 de cada funcionário.'
+    },
+    {
       nome: 'Tablet', icone: 'tablet', cor: '#c2410c', url: '/Tablet-Pesquisas/',
       resumo: 'Catálogo de produtos para o balcão.',
       detalhe: 'Busca por nome ou código, filtro por categoria e foto de cada produto. Tocar no produto mostra o código em tamanho grande.',
       extra: { texto: 'Cadastro de produtos', url: '/Tablet-Pesquisas/admin.html' }
+    },
+    {
+      nome: 'Lista Cassino', icone: 'lista', cor: '#9a3412', url: 'https://script.google.com/macros/s/AKfycbygDD1jpjAgFcRgS6xFl9ZzTPyLDjalISmn3w_yzb3xo6RP1Yn500wXnteQs6OZEzwG/exec',
+      resumo: 'Lista do dia da Padaria Cassino.',
+      detalhe: 'A caixa preenche as quantidades de manhã e de tarde e as encomendas. Ao finalizar, a lista vai em PDF por e-mail para a padaria.'
     },
     {
       nome: 'Empresas faturadas', icone: 'nota', cor: '#6d28d9', url: '/empresas-faturadas-online/',
@@ -308,6 +322,18 @@
 
   const ARTEFATOS = [
     {
+      nome: 'Produção de Natal · Centro', icone: 'estrela', cor: '#15803d',
+      url: 'https://claude.ai/artifact/3ekmHtHQjDFrHokxXaFmUm',
+      resumo: 'Produção de Natal e Ano Novo do Centro.',
+      detalhe: 'Metas de produção, doces de fornecedor, encomendas, equipes, cronograma e insumos, com o que já foi feito marcado em cada item.'
+    },
+    {
+      nome: 'Encomendas de Natal', icone: 'contagem', cor: '#b91c1c',
+      url: 'https://claude.ai/artifact/Y5qy68K6kCKEP4jmbcA21w',
+      resumo: 'Quadro de contagem das encomendas.',
+      detalhe: 'Para o balcão em dezembro: cada toque no +1 marca uma encomenda do produto, em quadradinhos como na folha da parede.'
+    },
+    {
       nome: 'Notas · Churrascaria Leão', icone: 'conferir', cor: '#155e75',
       url: 'https://claude.ai/artifact/NjudyFBsyStwqYTwFqWopy',
       resumo: 'Conferência das notas de compra.',
@@ -332,10 +358,16 @@
       detalhe: 'No recebimento, tire a foto da nota e a página confere NCM, CFOP, CST/CSOSN e ICMS de cada produto. Guarda o histórico das notas conferidas.'
     },
     {
-      nome: 'Controle NCM', icone: 'lupa', cor: '#a16207',
+      nome: 'NCM · Padaria Gaúcha', icone: 'lupa', cor: '#a16207',
       url: 'https://claude.ai/artifact/E16oMEuU6VkVFdrk9oYPZv',
       resumo: 'Revisão dos NCM da Padaria Gaúcha.',
       detalhe: 'Confere a classificação fiscal dos produtos. Os dados entram por importação manual, sem chave de API.'
+    },
+    {
+      nome: 'NCM · Churrascaria Leão', icone: 'lupa', cor: '#854d0e',
+      url: 'https://claude.ai/artifact/KbwVytU4s5EBKMhWYLPjxa',
+      resumo: 'Revisão dos NCM da Churrascaria Leão.',
+      detalhe: 'Confere a classificação fiscal dos produtos da churrascaria. Os dados entram por importação manual, sem chave de API.'
     }
   ];
 
